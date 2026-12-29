@@ -1,2 +1,2 @@
-nginx
+nginx:1.31.11
 redis
